@@ -16,7 +16,7 @@ How the function enumerate() works in python. It returns both the index and the 
 Hash Map is basically a dictionary in python. It allows us to store key-value pairs and retrieve values based on their keys
 in constant time.
 
-Always chec the number before you add it to the list. 
+Always check the number before you add it to the list. 
 This way, we can avoid adding duplicates and ensure that we only return the first pair of indices that sum up to the target.
 
 Key = what you search for
