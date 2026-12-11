@@ -39,3 +39,32 @@ class Solution(object):
                 del count[char]
         
         return len(count) == 0
+
+
+
+"""review
+Date: 11/12/2026 | Solved alone: no | Time taken: 20 min
+What i learned, was the function of dictionaries in python., how to use the get() method to retrieve values from a dictionary, and how to check if a key exists in a dictionary.
+
+"""
+
+
+class Solution(object):
+    def isAnagram(self, s, t):
+        if len(s) != len(t):
+            return False
+
+        count = {}
+        for char in s:
+            count[char] = count.get(char,0)+1
+        
+        for char in t:
+            if char not in count:
+                return False
+            count[char] = count.get(char)-1
+
+
+            if count[char] <0:
+                return False
+
+        return True
