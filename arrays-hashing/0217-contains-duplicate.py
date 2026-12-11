@@ -44,3 +44,25 @@ class Solution(object):
         return False
 
     
+
+
+"""Review 
+Date:11/12/2026 | Solved alone: yes | Time taken: 5 min
+
+What is wrong with my solution?
+- I used a dictionary instead of a set to store seen numbers.
+- i forgot the syntax for set which is seen = set() instead of seen = {} which is a dictionary.
+
+
+"""
+
+class Solution(object):
+    def containsDuplicate(self, nums):
+        seen = set() #used seen= {} which is a dictionary instead of a set
+        for x in nums:         #O(n)time complexity for iterating through nums
+            if x in seen:    #O(1) time complexity for checking if x is in seen
+                return True
+            seen.add(x)      #O(1) time complexity for adding x to seen
+        return False
+
+        #space complexity is O(n) because we are storing all the unique numbers in the seen set.
