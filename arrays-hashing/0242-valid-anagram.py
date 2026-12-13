@@ -68,3 +68,28 @@ class Solution(object):
                 return False
 
         return True
+    
+
+
+
+"""Review:
+Date: 13/12/2026 | Solved alone: no with hint but understand it more | Time taken: 15 min"""
+
+class Solution(object):
+    def isAnagram(self, s, t):
+        if len(s) != len(t):
+            return False
+        
+        count = {}
+        for char in s:
+            count[char] = count.get(char, 0) + 1
+        
+        for char in t:
+            count[char] = count.get(char, 0) - 1
+            if count[char] < 0:
+                return False
+
+
+        
+
+        return True
