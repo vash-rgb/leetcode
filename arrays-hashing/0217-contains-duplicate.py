@@ -66,3 +66,21 @@ class Solution(object):
         return False
 
         #space complexity is O(n) because we are storing all the unique numbers in the seen set.
+
+
+"""Review
+Date: 16/12/2026 | Solved alone: yes | Time taken: 5 min
+
+However i didn't beat the time execution time of 96% of python submissions. I didn't use a set to store seen numbers and check for duplicates in O(1) time.
+ Instead i used a list which has O(n) time complexity for checking if x is in seen. 
+ This is why my solution is slower than the optimal solution."""
+
+class Solution(object):
+    def containsDuplicate(self, nums):
+        seen = []
+        for x in nums:
+            if x in seen:
+                return True
+            seen.append(x)
+        return False
+        

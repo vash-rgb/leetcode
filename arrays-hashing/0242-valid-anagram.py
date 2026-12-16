@@ -85,6 +85,8 @@ class Solution(object):
             count[char] = count.get(char, 0) + 1
         
         for char in t:
+            if char not in count:
+                return False
             count[char] = count.get(char, 0) - 1
             if count[char] < 0:
                 return False
