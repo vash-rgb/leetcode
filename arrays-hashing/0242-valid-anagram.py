@@ -95,3 +95,27 @@ class Solution(object):
         
 
         return True
+
+
+"""Review:
+Date: 16/12/2026 | Solved alone: yes | Time taken: 5 min"""
+"""Fully solved without any hint,  only looked up dictionary features, next time work on solving without looking up dictionary features. I need to know the dictionary features by heart.
+And be able to make flow charts before coding"""
+class Solution(object):
+    def isAnagram(self, s, t):
+        if len(s) != len(t):
+            return False
+        
+        count = {}
+
+        for char in s:
+            count[char] = count.get(char, 0) + 1
+
+        for char in t:
+            if char not in count:
+                return False
+            count[char] = count.get(char) - 1
+            if count[char] < 0:
+                return False
+        return True
+        
